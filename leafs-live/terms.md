@@ -23,7 +23,8 @@ the law allows, the developer isn't liable for any loss or damage from using the
   categories, tags, labels, branded content, thumbnails, visibility, made for kids) you set on
   your channels with them, and the ads you run or snooze. You're also responsible for the Discord
   stream notifications you set up and the webhooks you give the app, and for what they post in your
-  Discord server, and for the Discord bot whose token you give the app.
+  Discord server, for the Discord bot whose token you give the app, and for the Discord giveaways
+  you run with it (their prizes, their rules and their winners).
 - You keep following the terms and community rules of the platforms you stream on, including
   their limits on bots and automated messages.
 - Your rules, overlays and settings are yours. The developer claims no rights to them and never
@@ -36,7 +37,7 @@ Leafs Live uses YouTube API Services. By connecting YouTube you agree to the
 the [Google Privacy Policy](https://policies.google.com/privacy). Twitch's
 [terms of service](https://www.twitch.tv/p/legal/terms-of-service/) apply to your Twitch accounts,
 and Discord's [terms of service](https://discord.com/terms) to what the notifications and your bot
-post there.
+post there, giveaways included.
 A Discord bot you make is yours, under Discord's
 [Developer Terms of Service](https://support-dev.discord.com/hc/en-us/articles/8562894815383) and
 [Developer Policy](https://support-dev.discord.com/hc/en-us/articles/8563934450327).

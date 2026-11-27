@@ -10,12 +10,12 @@ permalink: /leafs-live/privacy/
 Leafs Live is a desktop app for Windows that reads a streamer's Twitch and YouTube chats, sends the
 streamer's replies, the thank-you messages the streamer turns on, the answers to the viewer
 commands the streamer turns on, the timed messages, the ad break lines and the now playing line the streamer turns on and the lines of the polls and giveaways the streamer runs, carries out the moderation actions the streamer clicks, the chat commands
-the streamer types and the moderation rules the streamer turns on, manages the Twitch channel points rewards the streamer makes in it, gives and takes Twitch VIP for the VIP Stamps the streamer turns on, adds Twitch stream markers at the stream's hype moments (unless the streamer turns that off) and makes the Twitch clips and YouTube chapters of them the streamer asks for, posts the stream notifications the streamer sets up in their Discord server, and shows chat and the song playing on the PC on OBS overlays. This page explains what data it handles and where that data goes.
+the streamer types and the moderation rules the streamer turns on, manages the Twitch channel points rewards the streamer makes in it, gives and takes Twitch VIP for the VIP Stamps the streamer turns on, adds Twitch stream markers at the stream's hype moments (unless the streamer turns that off) and makes the Twitch clips and YouTube chapters of them the streamer asks for, posts the stream notifications and runs the giveaways the streamer sets up in their Discord server, and shows chat and the song playing on the PC on OBS overlays. This page explains what data it handles and where that data goes.
 
 **In short:** Leafs Live has no server of its own, no Leafs account, no analytics, no ads and no
 tracking. The developer receives no data from it. Your accounts, chat history and overlays stay on
 your PC. The app talks only to Twitch and Google (YouTube) for the accounts you connect, to Discord for
-the stream notifications you set up and the Discord bot you add, to Google Fonts when you add a font, and to 7TV, BetterTTV and
+the stream notifications and giveaways you set up and the Discord bot you add, to Google Fonts when you add a font, and to 7TV, BetterTTV and
 FrankerFaceZ for their emotes.
 
 ## On your PC
@@ -84,6 +84,11 @@ ended) with each viewer's entry: their name, user ID, what they entered (such as
 account name), their chances and when; and each draw, with the random seed it used, every entry
 it drew from and the winner, so the draw can be checked again. A giveaway you cancel is deleted
 with its entries.
+For Discord giveaways, it keeps each one you post (its prize, settings and messages, its channel,
+the IDs of its post and of its announcements, when it was posted and finished) and each draw, with
+the random seed it used, everyone who had reacted then (their Discord user ID, display name and
+username, and their chances) and who won, so the draw can be checked again. Members' roles are not
+kept, only the chances they gave. A Discord giveaway you cancel is deleted.
 For the word game, it keeps each round you play (its level, language, letters and words, its goal,
 when it ran and how it ended) and the points viewers scored in it: their name, user ID, the word they
 found (or the round's bonus), the points and when. The boards of this stream's and all-time points
@@ -136,6 +141,8 @@ them as the same person).
   default; you can change that in Settings, or keep them forever. Viewer records, viewer stats,
   stream recaps, hype moments, word game rounds and points and word brawl fights and hits stay until you delete the profile,
   and stream pack files until you delete them.
+- **Discord:** finished Discord giveaways, with the names they drew from, are deleted after the same
+  90 days by default, or as your Settings say; one still running stays until you finish or cancel it.
 - **YouTube:** messages, moderation log entries, alert events, chat race places, poll votes (and the polls YouTube viewers voted in), giveaway entries (and the giveaways YouTube viewers entered) and stream times are deleted after 30 days, viewer stats and YouTube's part of stream recaps, hype moments and stream pack files 30 days after the stream they're about (a stream pack with nothing else left is deleted), word game points 30 days after they were scored, word brawl hits 30 days after their fight, and viewer records
   30 days after they were last seen, or sooner if your Settings say so. A viewer who chats again is
   seen again.
@@ -391,7 +398,8 @@ including the Limited Use requirements. See also the
 ## Discord
 
 Leafs Live posts to Discord only for the notifications you turn on, each through the webhook you
-paste into its Discord view or through your own Discord bot (below), as you pick for it. A webhook
+paste into its Discord view or through your own Discord bot (below), as you pick for it, and for
+the giveaways you post through your bot (below). A webhook
 needs no Discord account or login: its URL is what lets it post in one channel, so the app keeps
 it in Windows Credential Manager and never shows it on a page, in the log or in diagnostics. When
 you add a webhook, the app asks Discord for its name and its channel's and server's IDs. When one
@@ -425,12 +433,32 @@ from Discord's image server. It asks when you add the bot, when you press *Check
 you open the Accounts view (at most once a minute). When you pick the channel a notification posts
 in, it also asks for that server's channels (their names, categories and permission settings), its
 roles (their names, colors, permissions and whether anyone can mention them) and the bot's own
-roles there, to say where the bot can post and which roles it can ping; it never reads other
-members. *Invite to a server*, *Fix permissions* and *Open the Developer Portal* open Discord's own
-pages in your web browser. The bot posts only the stream notifications you set to post with it,
-as described above; it reacts to nothing and reads no messages in your servers. Removing it in
-Leafs Live deletes its token from your PC; the bot stays in Discord and in your servers until you
-delete or kick it there.
+roles there, to say where the bot can post and which roles it can ping. The same list of roles is
+how you pick a notification's or a giveaway's roles by name, and for a notification posted through
+a webhook the app asks for it through your bot when the bot is in that webhook's server. *Invite to
+a server*, *Fix permissions* and *Open the Developer Portal* open Discord's own pages in your web
+browser. The bot posts only the stream notifications you set to post with it, as described above,
+and the giveaways you post (below); it reads no messages in your servers other than its own
+giveaway posts (for their reactions), and sends no direct messages. Removing it in Leafs Live
+deletes its token from your PC; the bot stays in Discord and in your servers until you delete or
+kick it there.
+
+Discord giveaways run only through your bot, and only when you act. When you pick a giveaway's
+emoji, the app asks Discord for the server's own emojis (their names, shown from Discord's image
+server). *Post* posts the giveaway message you wrote in the channel you picked, filled with the
+prize, the emoji, how many winners, the roles with more chances and your name and picture link, with
+only the roles you picked mentioned, and the bot reacts to it with the emoji so people can enter by
+clicking it; if the bot can't react, the post is deleted again. *Refresh* asks Discord how many
+reacted. *Draw* asks Discord who reacted with the giveaway's emoji (their user ID, display name and
+username; bots are left out) and, only when the giveaway gives roles more chances, those people's
+roles in the server: with your bot's *Server Members Intent* on, from the server's member list,
+which Discord gives a thousand members a page with their roles (the app keeps the roles of the
+people who reacted while it draws and nothing of the others), else one person at a time. Someone
+who left the server is left out. The draw itself happens on your PC. *Announce* posts the winner
+message you wrote as a reply to the giveaway, mentioning the winners, or edits the giveaway's post
+into it, as you picked. *Cancel* deletes the bot's giveaway post and its announcements in Discord;
+*Finish* leaves them there. What the app keeps of each giveaway is described under
+*Chat history and viewers* above.
 
 ## Third-party emotes
 
