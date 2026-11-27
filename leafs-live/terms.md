@@ -35,7 +35,8 @@ Leafs Live uses YouTube API Services. By connecting YouTube you agree to the
 [YouTube Terms of Service](https://www.youtube.com/t/terms), and Google's use of your data follows
 the [Google Privacy Policy](https://policies.google.com/privacy). Twitch's
 [terms of service](https://www.twitch.tv/p/legal/terms-of-service/) apply to your Twitch accounts,
-and Discord's [terms of service](https://discord.com/terms) to what the notifications post there.
+and Discord's [terms of service](https://discord.com/terms) to what the notifications and your bot
+post there.
 A Discord bot you make is yours, under Discord's
 [Developer Terms of Service](https://support-dev.discord.com/hc/en-us/articles/8562894815383) and
 [Developer Policy](https://support-dev.discord.com/hc/en-us/articles/8563934450327).

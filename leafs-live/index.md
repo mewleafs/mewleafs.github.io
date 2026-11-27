@@ -132,12 +132,14 @@ by name), tags, language, content classification labels and branded content, and
 broadcast's description, category, visibility, made for kids and a thumbnail from your pictures,
 for the live broadcast, an upcoming one or a new one you schedule on a stream key; save it as a
 preset ("Guild Wars 2 night") to apply again with one click. Discord notifications, off until
-you set one up, announce each stream in your Discord server through a webhook: one message per
+you set one up, announce each stream in your Discord server through a webhook or your own Discord
+bot (which can also publish to the servers following an announcement channel): one message per
 stream with the roles you pick mentioned where you put them, written in a visual editor or as
 Discord's JSON (with variables for the title, category, viewers, links, how long you've been live
 and more, and a preview in Discord's look), the stream's picture, updated every 30 minutes or as
 often as you choose while you're live, and edited, deleted, left or replaced by your ended message
-when the stream ends; several webhooks can post to several servers, and *Send a test* tries one.
+when the stream ends; several notifications can post to several channels and servers, and *Send a
+test* tries one.
 Now playing shows the song playing on your PC (Spotify, a browser, Apple Music or any app in
 Windows' media controls, with no login) on stream with its cover and a moving progress bar, and in
 the app and the dock with Previous, Play or Pause and Next for that app; it follows Windows'

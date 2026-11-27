@@ -390,11 +390,12 @@ including the Limited Use requirements. See also the
 
 ## Discord
 
-Leafs Live posts to Discord only through the webhooks you paste into its Discord view, and only for
-the notifications you turn on. It needs no Discord account or login: a webhook's URL is what lets
-it post in one channel, so the app keeps it in Windows Credential Manager and never shows it on a
-page, in the log or in diagnostics. When you add a webhook, the app asks Discord for its name and
-its channel's and server's IDs. When one of the notification's platforms goes live, it posts the
+Leafs Live posts to Discord only for the notifications you turn on, each through the webhook you
+paste into its Discord view or through your own Discord bot (below), as you pick for it. A webhook
+needs no Discord account or login: its URL is what lets it post in one channel, so the app keeps
+it in Windows Credential Manager and never shows it on a page, in the log or in diagnostics. When
+you add a webhook, the app asks Discord for its name and its channel's and server's IDs. When one
+of the notification's platforms goes live, it posts the
 message you wrote, filled with your name and picture link, your stream's title, category, viewer
 counts and links, and the stream's picture, which the app downloads from Twitch's and YouTube's
 image servers and uploads with the message. Only the roles you picked are mentioned. While you're
@@ -406,10 +407,12 @@ follows, subs, bits, memberships, Super Chats per currency, raids, peak viewers)
 them, the names of the five Twitch viewers who wrote most, the chat race's Twitch podium and the
 top hype moments (their times, the names you gave them and links to the stream at that point); the
 recap page's *Post to Discord* posts it again. YouTube viewers' names never go to Discord.
-*Send a test* posts a test message, which you can delete from the app. Nothing else about your
+*Send a test* posts a test message, which you can delete from the app. Through your bot, in an
+announcement channel, the app also publishes each new message to the servers that follow that
+channel when you turn *Publish* on for the notification (tests are never published). Nothing else about your
 viewers or your chat is sent to Discord. What's posted is in your Discord server, under
 [Discord's privacy policy](https://discord.com/privacy). Deleting a notification in Leafs Live
-forgets its webhook; messages already posted stay in Discord until you delete them there, and you
+forgets its webhook (or its bot channel); messages already posted stay in Discord until you delete them there, and you
 can delete a webhook itself in Discord's channel settings at any time.
 
 You can also add a Discord bot of your own, which you make in Discord's Developer Portal, by
@@ -419,10 +422,15 @@ log or in diagnostics. With it, the app asks Discord for the bot's name and pict
 name and settings (*Server Members Intent*, *Public Bot*, *Requires OAuth2 Code Grant*) and the
 servers the bot is in with its permissions there, and shows the bot's and the servers' pictures
 from Discord's image server. It asks when you add the bot, when you press *Check again*, and when
-you open the Accounts view (at most once a minute). *Invite to a server* and *Open the Developer
-Portal* open Discord's own pages in your web browser. The bot posts nothing, reacts to nothing and
-reads no messages or members in your servers. Removing it in Leafs Live deletes its token from
-your PC; the bot stays in Discord and in your servers until you delete or kick it there.
+you open the Accounts view (at most once a minute). When you pick the channel a notification posts
+in, it also asks for that server's channels (their names, categories and permission settings), its
+roles (their names, colors, permissions and whether anyone can mention them) and the bot's own
+roles there, to say where the bot can post and which roles it can ping; it never reads other
+members. *Invite to a server*, *Fix permissions* and *Open the Developer Portal* open Discord's own
+pages in your web browser. The bot posts only the stream notifications you set to post with it,
+as described above; it reacts to nothing and reads no messages in your servers. Removing it in
+Leafs Live deletes its token from your PC; the bot stays in Discord and in your servers until you
+delete or kick it there.
 
 ## Third-party emotes
 
