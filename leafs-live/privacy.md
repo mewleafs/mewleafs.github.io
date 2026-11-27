@@ -5,7 +5,7 @@ permalink: /leafs-live/privacy/
 
 # Leafs Live: privacy policy
 
-*Last updated: 30 October 2026*
+*Last updated: 26 November 2026*
 
 Leafs Live is a desktop app for Windows that reads a streamer's Twitch and YouTube chats, sends the
 streamer's replies, the thank-you messages the streamer turns on, the answers to the viewer
@@ -15,7 +15,7 @@ the streamer types and the moderation rules the streamer turns on, manages the T
 **In short:** Leafs Live has no server of its own, no Leafs account, no analytics, no ads and no
 tracking. The developer receives no data from it. Your accounts, chat history and overlays stay on
 your PC. The app talks only to Twitch and Google (YouTube) for the accounts you connect, to Discord for
-the stream notifications you set up, to Google Fonts when you add a font, and to 7TV, BetterTTV and
+the stream notifications you set up and the Discord bot you add, to Google Fonts when you add a font, and to 7TV, BetterTTV and
 FrankerFaceZ for their emotes.
 
 ## On your PC
@@ -25,13 +25,16 @@ FrankerFaceZ for their emotes.
   blocked words and allowed links, your viewer commands with their counters and how many times
   each was used, your timed messages, your saved polls and giveaways, your stream ideas (with their notes, links and days), your
   Discord stream notifications (their messages, the roles they mention, what Discord said about
-  each webhook and the ID of each stream's message), overlays
+  each webhook and the ID of each stream's message), what Discord said about your Discord bot (its
+  name and picture link, its app's name and settings, and the servers it's in with its permissions
+  there), overlays
   with their fonts, pictures, videos and sounds (with how loud each sound is, measured on your PC so
   they play at the same level), which third-party emote providers are on, and the chat history
   (below). The profile folder also keeps the third-party emotes' pictures (below). A stream idea's link
   opens in your own web browser when you click *Open*; the app itself doesn't visit it.
-- **Sign-ins** (Twitch and Google tokens) and the **Discord webhooks** of your stream
-  notifications are kept in Windows Credential Manager, never in the profile folder.
+- **Sign-ins** (Twitch and Google tokens), the **Discord webhooks** of your stream
+  notifications and your **Discord bot's token** are kept in Windows Credential Manager, never in
+  the profile folder.
 - **Overlays and the dock** are served only to your own PC (`127.0.0.1`), for OBS. They never get
   your sign-ins.
 - **Remote control** is off until you turn it on. Then the app answers calls from your own PC
@@ -408,6 +411,18 @@ viewers or your chat is sent to Discord. What's posted is in your Discord server
 [Discord's privacy policy](https://discord.com/privacy). Deleting a notification in Leafs Live
 forgets its webhook; messages already posted stay in Discord until you delete them there, and you
 can delete a webhook itself in Discord's channel settings at any time.
+
+You can also add a Discord bot of your own, which you make in Discord's Developer Portal, by
+pasting its token in the Accounts view. The app keeps the token in Windows Credential Manager,
+sends it only to Discord, with each of the bot's requests, and never shows it on a page, in the
+log or in diagnostics. With it, the app asks Discord for the bot's name and picture, its app's
+name and settings (*Server Members Intent*, *Public Bot*, *Requires OAuth2 Code Grant*) and the
+servers the bot is in with its permissions there, and shows the bot's and the servers' pictures
+from Discord's image server. It asks when you add the bot, when you press *Check again*, and when
+you open the Accounts view (at most once a minute). *Invite to a server* and *Open the Developer
+Portal* open Discord's own pages in your web browser. The bot posts nothing, reacts to nothing and
+reads no messages or members in your servers. Removing it in Leafs Live deletes its token from
+your PC; the bot stays in Discord and in your servers until you delete or kick it there.
 
 ## Third-party emotes
 

@@ -229,7 +229,7 @@ every action with its URL ready to copy and a manual to save. The interface work
 
 Everything runs on your streaming PC. There's no Leafs account and no Leafs server: the app talks
 only to Twitch and YouTube for the accounts you connect, to Discord for the notifications you set
-up, and to Google Fonts when you add a font.
+up and the Discord bot you add, and to Google Fonts when you add a font.
 
 ## Google and YouTube
 
