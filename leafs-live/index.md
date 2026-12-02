@@ -141,10 +141,12 @@ and more, and a preview in Discord's look), the stream's picture, updated every 
 often as you choose while you're live, and edited, deleted, left or replaced by your ended message
 when the stream ends; several notifications can post to several channels and servers, and *Send a
 test* tries one. Discord giveaways run in your server through your bot: it posts the giveaway you
-write (with the same editor and preview) and reacts with its emoji, one of the usual ones or your
-server's own, so whoever reacts is in; when you choose, the app draws the winners (members of the
-roles you pick get more chances, only their best role counting), lets you reroll any of them,
-announces them as a reply or in the giveaway's post, and keeps a draw log to check every draw.
+write (with the same editor and preview, and the day you mean to draw if you give one, shown to
+everyone in their own timezone with a countdown) and reacts with its emoji, one of the usual ones or
+your server's own, so whoever reacts is in; you can edit the post while it runs; when you choose,
+the app draws the winners (members of the roles you pick get more chances, only their best role
+counting), lets you reroll any of them, announces them as a reply or in the giveaway's post, and
+keeps a draw log to check every draw.
 Now playing shows the song playing on your PC (Spotify, a browser, Apple Music or any app in
 Windows' media controls, with no login) on stream with its cover and a moving progress bar, and in
 the app and the dock with Previous, Play or Pause and Next for that app; it follows Windows'

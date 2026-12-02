@@ -5,7 +5,7 @@ permalink: /leafs-live/privacy/
 
 # Leafs Live: privacy policy
 
-*Last updated: 26 November 2026*
+*Last updated: 1 December 2026*
 
 Leafs Live is a desktop app for Windows that reads a streamer's Twitch and YouTube chats, sends the
 streamer's replies, the thank-you messages the streamer turns on, the answers to the viewer
@@ -446,10 +446,11 @@ kick it there.
 Discord giveaways run only through your bot, and only when you act. When you pick a giveaway's
 emoji, the app asks Discord for the server's own emojis (their names, shown from Discord's image
 server). *Post* posts the giveaway message you wrote in the channel you picked, filled with the
-prize, the emoji, how many winners, the roles with more chances and your name and picture link, with
-only the roles you picked mentioned, and the bot reacts to it with the emoji so people can enter by
-clicking it; if the bot can't react, the post is deleted again. *Refresh* asks Discord how many
-reacted. *Draw* asks Discord who reacted with the giveaway's emoji (their user ID, display name and
+prize, the emoji, how many winners, the draw date you set, the roles with more chances and your name
+and picture link, with only the roles you picked mentioned, and the bot reacts to it with the emoji
+so people can enter by clicking it; if the bot can't react, the post is deleted again. The draw date
+is only shown: the app never draws on its own. *Edit* rewrites the giveaway's post with what you
+changed, in the same channel and with the same emoji. *Refresh* asks Discord how many reacted. *Draw* asks Discord who reacted with the giveaway's emoji (their user ID, display name and
 username; bots are left out) and, only when the giveaway gives roles more chances, those people's
 roles in the server: with your bot's *Server Members Intent* on, from the server's member list,
 which Discord gives a thousand members a page with their roles (the app keeps the roles of the
