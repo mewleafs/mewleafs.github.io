@@ -186,8 +186,8 @@ average of your last streams, messages per minute on both platforms or each apar
 counts, the busiest moments and what happened then (a raid, a burst of alerts, a marker) with the
 chat of that moment, the top chatters, the regulars who came and the ones who didn't, what came in
 (follows, subs and gift subs by tier, bits, memberships, Super Chats per currency, Jewels, raids in
-and out, channel points), the chat race's podium, polls, giveaways, ad breaks and markers. A banner
-offers it when a stream ends; export it as CSV, JSON or a picture to share, or post it to Discord.
+and out, channel points), the chat race's podium, polls, giveaways, ad breaks and markers. A line
+under the app's header offers it when a stream ends; export it as CSV, JSON or a picture to share, or post it to Discord.
 Hype moments are found while you're live: both chats rising against their own pace (laughter, hype,
 shock, a message many copy), hype trains, raids, gift bursts, big cheers, Super Chats close together,
 viewers' clips and viewer count jumps, as one moment when both platforms rise together, or a moment
@@ -202,7 +202,7 @@ When a stream ends, Leafs Live writes its stream pack into the profile folder fo
 videos, the hype moments with their chat as text only, messages per minute, markers, ad breaks and
 viewers' Twitch clips, including the ones made after the stream. The two apps never need to be open
 together; YouTube's parts leave the file after 30 days.
-While you're live, a strip under the header of the app and the dock shows the stream's numbers:
+While you're live, a strip under the dock's header and the live pill in the app's header show the stream's numbers:
 viewers on both platforms added up with each one's and a trend arrow, the peak, how long you've
 been live, who's in the Twitch chat, messages per minute, chatters and new chatters, follows, subs
 and gift subs, bits, the hype train's level, the next ad, YouTube's likes and views (once you turn
@@ -214,12 +214,12 @@ first message after missing streams is marked Welcome back (rules and important 
 the unban requests banned viewers send, to approve or deny with a note, counted on the dock's
 button; AutoMod's level, one for everything or one per category; and Twitch's blocked terms next
 to Leafs Live's own blocked words, to add, remove and copy from one list to the other. Twitch
-ads show in the Stream view, the app's header and the dock: when the next ad break comes, how
+ads show in the Stream view, the app's live pill and the dock: when the next ad break comes, how
 long it is and the snoozes left, with Snooze and Run an ad. A heads-up shortly before an ad and
 while one runs offers Pause alerts and Tell chat, and alerts can pause by themselves for each ad
 break and play what waited after it. Lines you turn on tell the Twitch chat by themselves before a
 scheduled ad, when a break starts and when it ends. One Play /
-Pause / Stop control, in the app's header and the dock's, holds or drops
+Pause / Stop control, in the app's live pill and the dock's header, holds or drops
 everything that can interrupt the stream: alerts on stream, featured messages and, if you choose,
 the thank-you messages and the channel points rewards Leafs Live's Twitch app created, which it
 pauses on Twitch itself. A simulator makes fake chat messages, follows, subs, raids, Super Chats, bans,
