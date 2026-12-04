@@ -5,7 +5,7 @@ permalink: /leafs-live/privacy/
 
 # Leafs Live: privacy policy
 
-*Last updated: 3 December 2026*
+*Last updated: 4 December 2026*
 
 Leafs Live is a desktop app for Windows that reads a streamer's Twitch and YouTube chats, sends the
 streamer's replies, the thank-you messages the streamer turns on, the answers to the viewer
@@ -129,8 +129,8 @@ video, so it can link to that point, whether you kept or dismissed it, the name 
 the marker and clip made of it. With each stream it also keeps its Twitch stream's ID, its Twitch
 and YouTube videos' IDs and the viewers' Twitch clips of it (each clip's ID, when it was made, how
 long it is and where it is in the video, not who made it).
-For Leafs Content, when a stream ends (unless you turn stream packs off in the Viewers view's
-settings), and when you press *Export for Leafs Content* on its recap, it writes a **stream pack**
+For Leafs Content, when a stream ends (unless you turn stream packs off in the Streams page's
+setup), and when you press *Export for Leafs Content* on its recap, it writes a **stream pack**
 file into the profile folder's `exports/streams`: when the stream was live on each platform with
 its videos' IDs and links, its hype moments you didn't dismiss (as above) with the text of the
 viewers' chat messages from 15 seconds before to 30 seconds after each one (no names or user IDs),

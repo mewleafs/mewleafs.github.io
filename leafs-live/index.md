@@ -180,14 +180,15 @@ with its own sound, the first activity in a stream of a VIP you
 gave a sound of their own plays a welcome (on screen, or only its sound) with that sound at a
 volume of its own and sends a welcome line (every VIP gets one if you choose), and `!passport` (off
 until you turn it on) tells a viewer how many stamps they have; the dock shows who got one this stream and
-how far each viewer is this month. Viewers lists everyone your chats
+how far each viewer is this month. People lists everyone your chats
 have seen on Twitch and YouTube, searchable and sorted by when they last or first came, streams,
 messages or support: when each was last seen and in which stream, how many of the latest streams
 they came to and streams in a row, who only watched on Twitch, their messages, when they usually
 arrive, their first message, what they gave (Super Chats in their own currency), their channel
 points, chat race places, polls and giveaways, with filters for this stream, new viewers,
-regulars, regulars who've gone missing and supporters, and a summary of each stream (chatters,
-new and returning viewers, messages per minute). Each stream has a recap: its numbers next to the
+regulars, regulars who've gone missing and supporters, and keeps each VIP's welcome sound with
+them. Streams lists each stream with a summary (how long, chatters, who only watched, new and
+returning viewers, messages per minute, hype moments). Each stream has a recap: its numbers next to the
 average of your last streams, messages per minute on both platforms or each apart with the viewer
 counts, the busiest moments and what happened then (a raid, a burst of alerts, a marker) with the
 chat of that moment, the top chatters, the regulars who came and the ones who didn't, what came in
