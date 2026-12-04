@@ -120,8 +120,8 @@ the month's bits (with Twitch's leaderboard of the month), YouTube members of th
 Super Chats and Stickers (names only) and Jewels, the stream's hype train top contributors and
 raids, and if you like the stream's moderators and top chatters; subscribers and members can be
 grouped by their Twitch tier or YouTube membership level; each section can be turned off, renamed and reordered, with your own
-title and end text, a background, a speed or a total time, and a loop. You roll them from the app, the dock or
-the overlay editor; they never include follows. The app also shows each past stream's credits,
+title and end text, a background, a speed or a total time, and a loop. You roll them from the app or
+the dock; they never include follows. The app also shows each past stream's credits,
 and the past chat races, word games and word brawl fights.
 The app opens on Home: before a stream, the title and category as last seen with a checklist of
 what's ready (Discord's announcement, the overlays OBS has loaded, the bots, YouTube's quota, the VIP
