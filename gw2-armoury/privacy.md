@@ -24,7 +24,7 @@ own browser.
   with the read-only permissions `characters`, `builds` and `inventories`. You can delete the key
   at any time on ArenaNet's account page, or by clearing your browser's site data.
 - **What gets published:** your settings (which game modes and sections to show, skins and dyes included, the language,
-  whether viewers can see your character's other builds, whether the character line shows, and where the overlay's button goes) and a
+  whether viewers can see your character's other builds, whether the character line shows, where the overlay's button goes and whether it reminds viewers of the build) and a
   snapshot of your build: the character's name, profession, specializations, build name, and the
   game's ID numbers for your traits, skills, pets, legends, equipment and upgrades, and for the skins
   and dyes on your armor, back item and weapons, with the time it was read. The skins and dyes are
@@ -41,8 +41,8 @@ own browser.
 
 ## Viewers
 
-- The extension doesn't ask for your Twitch identity and doesn't store or send any information
-  about you. Twitch gives every extension your language, the light or dark theme and the state of
+- The extension doesn't ask for your Twitch identity and never sends any information about you;
+  what it keeps in your browser is listed below. Twitch gives every extension your language, the light or dark theme and the state of
   the video player; GW2 Armoury uses these only to show the build in your language and theme and to
   stay out of the way of the player's controls.
 - To show item, trait, skill, skin and dye names, icons and colours (and, when the streamer shows the character line,
@@ -50,8 +50,10 @@ own browser.
   `api.guildwars2.com` and images from `render.guildwars2.com`, both run by ArenaNet. Like any
   website, those servers can see your IP address; see ArenaNet's privacy policy.
 - That public game data and the streamer's last build are cached in your browser's local storage so the
-  extension loads faster and makes fewer requests. It holds no personal data, and you can clear it
-  at any time by clearing your browser's site data.
+  extension loads faster and makes fewer requests. The video overlay also keeps there today's date and
+  the ID numbers of the channels where it has reminded you of the streamer's build today, so it does that
+  only once a day per channel; an older day's list is ignored and replaced. None of this leaves your browser, and you
+  can clear it at any time by clearing your browser's site data.
 - **Copy build code** writes the in-game build code to your clipboard only when you click it. The
   extension never reads your clipboard.
 
