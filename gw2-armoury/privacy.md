@@ -5,10 +5,10 @@ permalink: /gw2-armoury/privacy/
 
 # GW2 Armoury: privacy policy
 
-*Last updated: 3 December 2026*
+*Last updated: 4 December 2026*
 
-GW2 Armoury is a Twitch Extension that shows a streamer's current Guild Wars 2 build (gear, traits,
-skills, pets and legends) in a panel, on the video and in the Twitch mobile app. This page explains
+GW2 Armoury is a Twitch Extension that shows a streamer's current Guild Wars 2 build (gear and its
+skins and dyes, traits, skills, pets and legends) in a panel, on the video and in the Twitch mobile app. This page explains
 what data it handles and where that data goes.
 
 **In short:** the extension has no server of its own, no analytics, no ads, no cookies and no
@@ -23,14 +23,15 @@ own browser.
   is open. It's never sent to Twitch, to viewers or to the developer. The extension only needs a key
   with the read-only permissions `characters`, `builds` and `inventories`. You can delete the key
   at any time on ArenaNet's account page, or by clearing your browser's site data.
-- **What gets published:** your settings (which game modes and sections to show, the language,
+- **What gets published:** your settings (which game modes and sections to show, skins and dyes included, the language,
   whether viewers can see your character's other builds, and where the overlay's button goes) and a
   snapshot of your build: the character's name, profession, specializations, build name, and the
-  game's ID numbers for your traits, skills, pets, legends, equipment and upgrades, with the time it
-  was read. Unless you turn off *Viewers can see the character's other builds* on the extension's
+  game's ID numbers for your traits, skills, pets, legends, equipment and upgrades, and for the skins
+  and dyes on your armor, back item and weapons, with the time it was read. The skins and dyes are
+  left out when no game mode shows them (the *Appearance* row of the configuration page's sections). Unless you turn off *Viewers can see the character's other builds* on the extension's
   configuration page, the snapshot also holds the character's other build templates: each one's
   number, name, specializations and the ID numbers of its traits, skills, pets and legends, without
-  any equipment (equipment is published only for the build you're playing). This is saved in Twitch's Extension Configuration Service and
+  any equipment, skins or dyes (those are published only for the build you're playing). This is saved in Twitch's Extension Configuration Service and
   sent to viewers through Twitch, so anyone who can view your channel's extension can see it. It
   never contains your API key, your account name or anything else from your account.
 
@@ -40,7 +41,7 @@ own browser.
   about you. Twitch gives every extension your language, the light or dark theme and the state of
   the video player; GW2 Armoury uses these only to show the build in your language and theme and to
   stay out of the way of the player's controls.
-- To show item, trait and skill names and icons, your browser downloads public game data from
+- To show item, trait, skill, skin and dye names, icons and colours, your browser downloads public game data from
   `api.guildwars2.com` and images from `render.guildwars2.com`, both run by ArenaNet. Like any
   website, those servers can see your IP address; see ArenaNet's privacy policy.
 - That public game data and the streamer's last build are cached in your browser's local storage so the
