@@ -5,7 +5,7 @@ permalink: /gw2-armoury/privacy/
 
 # GW2 Armoury: privacy policy
 
-*Last updated: 25 October 2026*
+*Last updated: 3 December 2026*
 
 GW2 Armoury is a Twitch Extension that shows a streamer's current Guild Wars 2 build (gear, traits,
 skills, pets and legends) in a panel, on the video and in the Twitch mobile app. This page explains
@@ -23,10 +23,14 @@ own browser.
   is open. It's never sent to Twitch, to viewers or to the developer. The extension only needs a key
   with the read-only permissions `characters`, `builds` and `inventories`. You can delete the key
   at any time on ArenaNet's account page, or by clearing your browser's site data.
-- **What gets published:** your settings (which game modes and sections to show, the language and
-  where the overlay's button goes) and a snapshot of your build: the character's name, profession,
-  specializations, build name, and the game's ID numbers for your traits, skills, equipment and
-  upgrades, with the time it was read. This is saved in Twitch's Extension Configuration Service and
+- **What gets published:** your settings (which game modes and sections to show, the language,
+  whether viewers can see your character's other builds, and where the overlay's button goes) and a
+  snapshot of your build: the character's name, profession, specializations, build name, and the
+  game's ID numbers for your traits, skills, pets, legends, equipment and upgrades, with the time it
+  was read. Unless you turn off *Viewers can see the character's other builds* on the extension's
+  configuration page, the snapshot also holds the character's other build templates: each one's
+  number, name, specializations and the ID numbers of its traits, skills, pets and legends, without
+  any equipment (equipment is published only for the build you're playing). This is saved in Twitch's Extension Configuration Service and
   sent to viewers through Twitch, so anyone who can view your channel's extension can see it. It
   never contains your API key, your account name or anything else from your account.
 
@@ -39,7 +43,7 @@ own browser.
 - To show item, trait and skill names and icons, your browser downloads public game data from
   `api.guildwars2.com` and images from `render.guildwars2.com`, both run by ArenaNet. Like any
   website, those servers can see your IP address; see ArenaNet's privacy policy.
-- That public game data and the last build shown are cached in your browser's local storage so the
+- That public game data and the streamer's last build are cached in your browser's local storage so the
   extension loads faster and makes fewer requests. It holds no personal data, and you can clear it
   at any time by clearing your browser's site data.
 - **Copy build code** writes the in-game build code to your clipboard only when you click it. The
