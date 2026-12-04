@@ -187,7 +187,12 @@ they came to and streams in a row, who only watched on Twitch, their messages, w
 arrive, their first message, what they gave (Super Chats in their own currency), their channel
 points, chat race places, polls and giveaways, with filters for this stream, new viewers,
 regulars, regulars who've gone missing and supporters, and keeps each VIP's welcome sound with
-them. Streams lists each stream with a summary (how long, chatters, who only watched, new and
+them. Twitch viewers earn achievements from their history in your channel: nine of them (messages,
+streams, streams in a row, games joined, support, months, chat race podiums, giveaways won and VIP
+stamps), each with ten levels that never go down, shown on their viewer card and in People,
+asked for in chat with `!achievements`, and marked on a viewer's next message when they reach one;
+the alert for it, off until you turn it on, thanks them in chat or shows a trophy card on stream in
+your overlay's theme, and you choose which achievements count. Streams lists each stream with a summary (how long, chatters, who only watched, new and
 returning viewers, messages per minute, hype moments). Each stream has a recap: its numbers next to the
 average of your last streams, messages per minute on both platforms or each apart with the viewer
 counts, the busiest moments and what happened then (a raid, a burst of alerts, a marker) with the

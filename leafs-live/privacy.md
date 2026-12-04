@@ -119,6 +119,11 @@ subs and gift subs with their tier and months, Super Chats and Super Stickers in
 currency, memberships and gifted memberships, Jewels, channel points redemptions by reward and
 raids, and when they followed. These are kept apart from the chat history, so how often someone comes is still known after
 the messages are gone.
+For achievements (Twitch only), it keeps the level each Twitch viewer reached on each achievement
+and when (levels never go down), the number of chat races, podiums, polls, giveaways and giveaway
+wins of each Twitch viewer whose records the chat history's retention deleted (so those counts
+don't drop), and, for up to six hours, a level a viewer just reached, until their next message
+shows it to you.
 For stream recaps, it keeps for each of your streams how many messages came each minute on each
 platform (counts, not the messages), the viewer counts it read while you were live, and the stream
 markers you made, the channels you raided and the ad breaks, with their times.
@@ -142,7 +147,7 @@ them as the same person).
 
 - **Twitch:** messages, moderation log entries, alert events, chat race places, polls with their votes, giveaways with their entries and stream times are deleted after 90 days by
   default; you can change that in Settings, or keep them forever. Viewer records, viewer stats,
-  stream recaps, hype moments, word game rounds and points and word brawl fights and hits stay until you delete the profile,
+  achievements, stream recaps, hype moments, word game rounds and points and word brawl fights and hits stay until you delete the profile,
   and stream pack files until you delete them.
 - **Discord:** finished Discord giveaways, with the names they drew from, are deleted after the same
   90 days by default, or as your Settings say; one still running stays until you finish or cancel it.
