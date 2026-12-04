@@ -121,7 +121,8 @@ Super Chats and Stickers (names only) and Jewels, the stream's hype train top co
 raids, and if you like the stream's moderators and top chatters; subscribers and members can be
 grouped by their Twitch tier or YouTube membership level; each section can be turned off, renamed and reordered, with your own
 title and end text, a background, a speed or a total time, and a loop. You roll them from the app, the dock or
-the overlay editor; they never include follows.
+the overlay editor; they never include follows. The app also shows each past stream's credits,
+and the past chat races, word games and word brawl fights.
 The app opens on Home: before a stream, the title and category as last seen with a checklist of
 what's ready (Discord's announcement, the overlays OBS has loaded, the bots, YouTube's quota, the VIP
 stamp), the last stream's recap in brief, what needs you and the ideas for tonight; while live, the
@@ -147,7 +148,7 @@ when the stream ends; several notifications can post to several channels and ser
 test* tries one. Discord giveaways run in your server through your bot: it posts the giveaway you
 write (with the same editor and preview, and the day you mean to draw if you give one, shown to
 everyone in their own timezone with a countdown) and reacts with its emoji, one of the usual ones or
-your server's own, so whoever reacts is in; you can edit the post while it runs; when you choose,
+your server's own, so whoever reacts is in; you can save one to post later and edit the post while it runs; when you choose,
 the app or the dock draws the winners (members of the roles you pick get more chances, only their best role
 counting), lets you reroll any of them, announces them as a reply or in the giveaway's post, and
 keeps a draw log to check every draw.

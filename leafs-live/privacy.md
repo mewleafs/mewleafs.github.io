@@ -86,7 +86,8 @@ ended) with each viewer's entry: their name, user ID, what they entered (such as
 account name), their chances and when; and each draw, with the random seed it used, every entry
 it drew from and the winner, so the draw can be checked again. A giveaway you cancel is deleted
 with its entries.
-For Discord giveaways, it keeps each one you post (its prize, settings and messages, its channel,
+For Discord giveaways, it keeps each one you save to post later (its prize, settings, messages and
+channel, up to 30) and each one you post (its prize, settings and messages, its channel,
 the IDs of its post and of its announcements, when it was posted and finished) and each draw, with
 the random seed it used, everyone who had reacted then (their Discord user ID, display name and
 username, and their chances) and who won, so the draw can be checked again. Members' roles are not
