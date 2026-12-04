@@ -5,7 +5,7 @@ permalink: /leafs-live/privacy/
 
 # Leafs Live: privacy policy
 
-*Last updated: 1 December 2026*
+*Last updated: 3 December 2026*
 
 Leafs Live is a desktop app for Windows that reads a streamer's Twitch and YouTube chats, sends the
 streamer's replies, the thank-you messages the streamer turns on, the answers to the viewer
@@ -23,7 +23,9 @@ FrankerFaceZ for their emotes.
 - **Each profile** is a folder you choose. Its database holds the accounts you connected (login,
   display name, picture link and permissions, never passwords or tokens), your rules with their
   blocked words and allowed links, your viewer commands with their counters and how many times
-  each was used, your timed messages, your saved polls and giveaways, your stream ideas (with their notes, links and days), your
+  each was used, your timed messages, your saved polls and giveaways, your stream ideas (with their notes, links and days), your stream's
+  title, category and language and your YouTube broadcast as Stream info last read or set them (so
+  Home can show them without asking again; YouTube's for at most 30 days), your
   Discord stream notifications (their messages, the roles they mention, what Discord said about
   each webhook and the ID of each stream's message), what Discord said about your Discord bot (its
   name and picture link, its app's name and settings, and the servers it's in with its permissions
@@ -143,7 +145,7 @@ them as the same person).
   and stream pack files until you delete them.
 - **Discord:** finished Discord giveaways, with the names they drew from, are deleted after the same
   90 days by default, or as your Settings say; one still running stays until you finish or cancel it.
-- **YouTube:** messages, moderation log entries, alert events, chat race places, poll votes (and the polls YouTube viewers voted in), giveaway entries (and the giveaways YouTube viewers entered) and stream times are deleted after 30 days, viewer stats and YouTube's part of stream recaps, hype moments and stream pack files 30 days after the stream they're about (a stream pack with nothing else left is deleted), word game points 30 days after they were scored, word brawl hits 30 days after their fight, and viewer records
+- **YouTube:** messages, moderation log entries, alert events, chat race places, poll votes (and the polls YouTube viewers voted in), giveaway entries (and the giveaways YouTube viewers entered) and stream times are deleted after 30 days, viewer stats and YouTube's part of stream recaps, hype moments and stream pack files 30 days after the stream they're about (a stream pack with nothing else left is deleted), word game points 30 days after they were scored, word brawl hits 30 days after their fight, the broadcast Stream info last read or set 30 days after it was, and viewer records
   30 days after they were last seen, or sooner if your Settings say so. A viewer who chats again is
   seen again.
 
@@ -262,7 +264,8 @@ viewer count and the category's box art each time the notification's message is 
 requests, the AutoMod levels, the blocked terms, the ad schedule and ad breaks, account dates, follow dates, the title, the category, the
 stream info Twitch gives, the list of rewards and the waiting redemptions are kept only in memory while the app runs, never
 saved (a reward you pick is saved by its ID and title; a stream info preset you save keeps what you
-put in it, in the profile's database). It posts only the messages you send; once you turn viewer commands on (they're off
+put in it, and your stream's title, category and language as Stream info last read or set them
+are kept for Home, in the profile's database). It posts only the messages you send; once you turn viewer commands on (they're off
 until you do), the answer to a command a viewer types in your chat, in that chat, for the commands
 that are on and the viewers each one allows, as the account the command sends as (your bot account
 by default, when you have one), with a shoutout as your streamer account for a command set to do
@@ -331,7 +334,9 @@ own Google client or, if you choose, your own.
   your channel's stream keys (never the keys themselves). Once a Discord stream notification that posts
   for YouTube is on, while you're live on YouTube, your live broadcast's title and viewer count each
   time its message is posted or updated (the app's last look at it when that's at most a few
-  minutes old). These are kept only in memory while the app runs. Once you turn on YouTube stats
+  minutes old). These are kept only in memory while the app runs, but for the broadcast Stream info
+  last read or set (its title, ID, scheduled time and whether it's live), kept for Home in the
+  profile's database for at most 30 days. Once you turn on YouTube stats
   (the live stats' + menu, or Viewers → Settings; off until you do), while you're live on YouTube,
   your live broadcast's viewer count, likes and views every 2 minutes, in one request: the viewer
   count is kept with that stream for 30 days, for its recap, and the likes and views only in memory
@@ -383,7 +388,7 @@ own Google client or, if you choose, your own.
   the YouTube Terms of Service and this policy, with links to both and to the Google Privacy
   Policy.
 - **Disconnecting:** *Disconnect* on the Accounts screen revokes the sign-in at Google, deletes it
-  from your PC, and deletes the profile's YouTube chat history, moderation log entries, alert events, chat race places, poll votes (and the polls YouTube viewers voted in), giveaway entries (and the giveaways YouTube viewers entered), stream times, viewer stats, word game points, word brawl hits, YouTube's
+  from your PC, and deletes the profile's YouTube chat history, moderation log entries, alert events, chat race places, poll votes (and the polls YouTube viewers voted in), giveaway entries (and the giveaways YouTube viewers entered), stream times, viewer stats, word game points, word brawl hits, the broadcast Stream info last read or set, YouTube's
   part of stream recaps, hype moments and stream pack files and YouTube viewer records (for a bot account, its name on the known bots list). You can also remove the
   access at any time on Google's [third-party access page](https://myaccount.google.com/connections);
   Leafs Live then can't sign in, and the account and its YouTube data are deleted within 30 days. Deleting data in Leafs Live

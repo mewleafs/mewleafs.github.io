@@ -122,11 +122,15 @@ raids, and if you like the stream's moderators and top chatters; subscribers and
 grouped by their Twitch tier or YouTube membership level; each section can be turned off, renamed and reordered, with your own
 title and end text, a background, a speed or a total time, and a loop. You roll them from the app, the dock or
 the overlay editor; they never include follows.
+The app opens on Home: before a stream, the title and category as last seen with a checklist of
+what's ready (Discord's announcement, the overlays OBS has loaded, the bots, YouTube's quota, the VIP
+stamp), the last stream's recap in brief, what needs you and the ideas for tonight; while live, the
+stream's numbers, what's running and what needs you. Nothing on it asks Twitch or YouTube.
 Stream ideas keep a list of things to do on stream (ideas, topics, things to
 react to or read), each with a note, a kind, links to open or copy and an optional day from which
 it's important: important ones come first, counted in the dock's Needs you and on the app's sidebar,
-which bounces when one comes due; search, filter by kind, drag to reorder, tick them done. They're in the app and
-the dock, never on stream. Stream info sets your stream's details on both platforms from one
+which bounces when one comes due; search, filter by kind, drag to reorder, tick them done. They're on the app's Home and
+in the dock, never on stream. Stream info sets your stream's details on both platforms from one
 form, in the app and the dock: a title shared by both or one for each, Twitch's category (search
 by name), tags, language, content classification labels and branded content, and the YouTube
 broadcast's description, category, visibility, made for kids and a thumbnail from your pictures,
@@ -187,8 +191,8 @@ average of your last streams, messages per minute on both platforms or each apar
 counts, the busiest moments and what happened then (a raid, a burst of alerts, a marker) with the
 chat of that moment, the top chatters, the regulars who came and the ones who didn't, what came in
 (follows, subs and gift subs by tier, bits, memberships, Super Chats per currency, Jewels, raids in
-and out, channel points), the chat race's podium, polls, giveaways, ad breaks and markers. A line
-under the app's header offers it when a stream ends; export it as CSV, JSON or a picture to share, or post it to Discord.
+and out, channel points), the chat race's podium, polls, giveaways, ad breaks and markers. Home
+offers it when a stream ends; export it as CSV, JSON or a picture to share, or post it to Discord.
 Hype moments are found while you're live: both chats rising against their own pace (laughter, hype,
 shock, a message many copy), hype trains, raids, gift bursts, big cheers, Super Chats close together,
 viewers' clips and viewer count jumps, as one moment when both platforms rise together, or a moment
