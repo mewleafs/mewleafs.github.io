@@ -43,7 +43,7 @@ FrankerFaceZ for their emotes.
   (`127.0.0.1`) that carry its key, which is kept in the app's settings file on your PC; calls from
   websites are refused. What an action does on Twitch or YouTube (a line in chat, a chat mode, a
   stream marker, an ad, stream info) is sent by the app the same way as from its own buttons. It
-  never gives out your sign-ins, and the list of the latest calls it shows in Settings is kept in
+  never gives out your sign-ins, and the list of the latest calls it shows in Connections is kept in
   memory only.
 - **Simulated events** (the app's simulator, to try alerts and overlays) are made on your PC, in
   simulated chats, and are never saved. Nothing about them reaches Twitch or YouTube, except that
@@ -52,7 +52,7 @@ FrankerFaceZ for their emotes.
   changes there changes only in memory.
 - **Now playing** reads what's playing from Windows' media controls on your PC (the app it plays
   in, the title, artist and album, its cover, where it is, and whether it plays): only for the
-  Now playing view, the dock and your overlays, kept in memory, never saved, and sent nowhere.
+  Stream page's Music tab, the dock and your overlays, kept in memory, never saved, and sent nowhere.
   The profile keeps which apps you picked and the names of the apps it has seen there. It reaches
   your chat only when you turn its chat line on or a viewer uses a command that says it (`!song`),
   sent like any other line. Its Play, Pause, Next and Previous buttons act on that app only.
@@ -338,7 +338,7 @@ own Google client or, if you choose, your own.
   minutes old). These are kept only in memory while the app runs, but for the broadcast Stream info
   last read or set (its title, ID, scheduled time and whether it's live), kept for Home in the
   profile's database for at most 30 days. Once you turn on YouTube stats
-  (the live stats' + menu, or Viewers → Settings; off until you do), while you're live on YouTube,
+  (the live stats' + menu, or Community → Streams → Setup; off until you do), while you're live on YouTube,
   your live broadcast's viewer count, likes and views every 2 minutes, in one request: the viewer
   count is kept with that stream for 30 days, for its recap, and the likes and views only in memory
   while the app runs, for the live stats.
@@ -385,10 +385,10 @@ own Google client or, if you choose, your own.
   advertising, sold or shared with anyone else.
 - **Where it's kept:** in the profile's database and its stream pack files on your PC, for at
   most 30 days, as described above. Your channel's name and picture are fetched again every week.
-- **Agreeing:** the Accounts screen and the first-run setup say that connecting YouTube agrees to
+- **Agreeing:** the Connections page and the first-run setup say that connecting YouTube agrees to
   the YouTube Terms of Service and this policy, with links to both and to the Google Privacy
   Policy.
-- **Disconnecting:** *Disconnect* on the Accounts screen revokes the sign-in at Google, deletes it
+- **Disconnecting:** *Disconnect* on the Connections page revokes the sign-in at Google, deletes it
   from your PC, and deletes the profile's YouTube chat history, moderation log entries, alert events, chat race places, poll votes (and the polls YouTube viewers voted in), giveaway entries (and the giveaways YouTube viewers entered), stream times, viewer stats, word game points, word brawl hits, the broadcast Stream info last read or set, YouTube's
   part of stream recaps, hype moments and stream pack files and YouTube viewer records (for a bot account, its name on the known bots list). You can also remove the
   access at any time on Google's [third-party access page](https://myaccount.google.com/connections);
@@ -404,7 +404,7 @@ including the Limited Use requirements. See also the
 ## Discord
 
 Leafs Live posts to Discord only for the notifications you turn on, each through the webhook you
-paste into its Discord view or through your own Discord bot (below), as you pick for it, and for
+paste into the Stream page's Discord tab or through your own Discord bot (below), as you pick for it, and for
 the giveaways you post through your bot (below). A webhook
 needs no Discord account or login: its URL is what lets it post in one channel, so the app keeps
 it in Windows Credential Manager and never shows it on a page, in the log or in diagnostics. When
@@ -430,13 +430,13 @@ forgets its webhook (or its bot channel); messages already posted stay in Discor
 can delete a webhook itself in Discord's channel settings at any time.
 
 You can also add a Discord bot of your own, which you make in Discord's Developer Portal, by
-pasting its token in the Accounts view. The app keeps the token in Windows Credential Manager,
+pasting its token on the Connections page. The app keeps the token in Windows Credential Manager,
 sends it only to Discord, with each of the bot's requests, and never shows it on a page, in the
 log or in diagnostics. With it, the app asks Discord for the bot's name and picture, its app's
 name and settings (*Server Members Intent*, *Public Bot*, *Requires OAuth2 Code Grant*) and the
 servers the bot is in with its permissions there, and shows the bot's and the servers' pictures
 from Discord's image server. It asks when you add the bot, when you press *Check again*, and when
-you open the Accounts view (at most once a minute). When you pick the channel a notification posts
+you open the Connections page (at most once a minute). When you pick the channel a notification posts
 in, it also asks for that server's channels (their names, categories and permission settings), its
 roles (their names, colors, permissions and whether anyone can mention them) and the bot's own
 roles there, to say where the bot can post and which roles it can ping. The same list of roles is

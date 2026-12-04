@@ -240,7 +240,7 @@ important mode; take the featured message off; start and end the stream session 
 start, end and show saved polls; open, close, draw and finish saved giveaways; start, pause,
 resume, skip, hint, shuffle and stop Word Sprout and turn its Endless on and off; start, pause, resume and stop a word brawl fight; roll and stop the credits; snooze or run Twitch ads; play, pause or skip what's playing; turn Twitch's slow, emote-only, followers-only, subscribers-only
 and Shield modes on and off and put a stream marker; apply saved stream info; send a line to chat;
-turn timed messages and viewer commands on and off; and play simulator presets. Settings lists
+turn timed messages and viewer commands on and off; and play simulator presets. Connections lists
 every action with its URL ready to copy and a manual to save. The interface works in English and Spanish.
 
 Everything runs on your streaming PC. There's no Leafs account and no Leafs server: the app talks
