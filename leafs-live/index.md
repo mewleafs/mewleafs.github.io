@@ -124,8 +124,8 @@ title and end text, a background, a speed or a total time, and a loop. You roll 
 the overlay editor; they never include follows.
 Stream ideas keep a list of things to do on stream (ideas, topics, things to
 react to or read), each with a note, a kind, links to open or copy and an optional day from which
-it's important: important ones come first, and the dock's button counts them with a small bounce
-when one comes due; search, filter by kind, drag to reorder, tick them done. They're in the app and
+it's important: important ones come first, counted in the dock's Needs you and on the app's sidebar,
+which bounces when one comes due; search, filter by kind, drag to reorder, tick them done. They're in the app and
 the dock, never on stream. Stream info sets your stream's details on both platforms from one
 form, in the app and the dock: a title shared by both or one for each, Twitch's category (search
 by name), tags, language, content classification labels and branded content, and the YouTube
@@ -144,7 +144,7 @@ test* tries one. Discord giveaways run in your server through your bot: it posts
 write (with the same editor and preview, and the day you mean to draw if you give one, shown to
 everyone in their own timezone with a countdown) and reacts with its emoji, one of the usual ones or
 your server's own, so whoever reacts is in; you can edit the post while it runs; when you choose,
-the app draws the winners (members of the roles you pick get more chances, only their best role
+the app or the dock draws the winners (members of the roles you pick get more chances, only their best role
 counting), lets you reroll any of them, announces them as a reply or in the giveaway's post, and
 keeps a draw log to check every draw.
 Now playing shows the song playing on your PC (Spotify, a browser, Apple Music or any app in
@@ -174,7 +174,8 @@ overlay sets. The stamp that reaches the amount turns into a celebration in the 
 with its own sound, the first activity in a stream of a VIP you
 gave a sound of their own plays a welcome (on screen, or only its sound) with that sound at a
 volume of its own and sends a welcome line (every VIP gets one if you choose), and `!passport` (off
-until you turn it on) tells a viewer how many stamps they have. Viewers lists everyone your chats
+until you turn it on) tells a viewer how many stamps they have; the dock shows who got one this stream and
+how far each viewer is this month. Viewers lists everyone your chats
 have seen on Twitch and YouTube, searchable and sorted by when they last or first came, streams,
 messages or support: when each was last seen and in which stream, how many of the latest streams
 they came to and streams in a row, who only watched on Twitch, their messages, when they usually
@@ -211,8 +212,8 @@ back, and the strip folds to one button; nothing of it is shown on stream.
 The same stats are on each viewer's card in the
 app and the dock, where you can link a person's Twitch and YouTube accounts as one, and a regular's
 first message after missing streams is marked Welcome back (rules and important mode can use it). Moderation shows your Twitch channel's moderation settings in the app and the dock:
-the unban requests banned viewers send, to approve or deny with a note, counted on the dock's
-button; AutoMod's level, one for everything or one per category; and Twitch's blocked terms next
+the unban requests banned viewers send, to approve or deny with a note, counted in the dock's
+Needs you and on the app's sidebar; AutoMod's level, one for everything or one per category; and Twitch's blocked terms next
 to Leafs Live's own blocked words, to add, remove and copy from one list to the other. Twitch
 ads show in the Stream view, the app's live pill and the dock: when the next ad break comes, how
 long it is and the snoozes left, with Snooze and Run an ad. A heads-up shortly before an ad and
