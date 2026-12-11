@@ -37,7 +37,7 @@ the commands…) in each of your live chats every few minutes, taking turns in y
 turn them on, and only after enough viewers have written since the last one, so a quiet chat isn't
 spammed. The same alerts play on stream in an Alerts widget, one at a time, with your own
 picture, GIF or video and sound from your PC, set on each type's own page in the Alerts view once
-for every overlay: the type, each amount range and each channel points reward can show the alert,
+for every overlay: the type, each amount range, each channel points reward and each custom Power-up can show the alert,
 play only a sound or show nothing, each with its own picture, sound and volume or none, and a
 ruler shows which range an amount lands on; each overlay keeps its own text and look, and you can skip or replay them from the app or the dock.
 Alerts that come with a viewer's message (bits, subs, Super Chats, milestones, channel points with
@@ -163,7 +163,8 @@ rewards in the app and the dock: make one with its cost, prompt, color, limits p
 viewer, cooldown and whether it skips the queue, then pause it, turn it off, edit it or delete it;
 what viewers redeem waits in a queue to complete or refund, one at a time or all of a reward at
 once. Rewards made on twitch.tv are listed too, and can be recreated in Leafs Live to manage them
-from there. Each reward also says how its redemptions show in the chat: grouped in one row that
+from there. Your custom Power-ups, which viewers buy with Bits, are listed with their price. Each
+reward and custom Power-up also says how its uses show in the chat: grouped in one row that
 counts them and who redeemed them (so a spammed reward doesn't bury the messages), a row each so
 what viewers typed can be read, or not in the chat at all. VIP Stamps, off until you turn it on,
 is a passport on Twitch: viewers get one stamp per stream by redeeming the reward you pick, and

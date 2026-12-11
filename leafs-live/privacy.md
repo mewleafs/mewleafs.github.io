@@ -5,7 +5,7 @@ permalink: /leafs-live/privacy/
 
 # Leafs Live: privacy policy
 
-*Last updated: 4 December 2026*
+*Last updated: 10 December 2026*
 
 Leafs Live is a desktop app for Windows that reads a streamer's Twitch and YouTube chats, sends the
 streamer's replies, the thank-you messages the streamer turns on, the answers to the viewer
@@ -69,7 +69,8 @@ that happened in your chat (deleted messages, timeouts, bans, warnings, lifted o
 chats: who did it, you, a moderator or one of your rules, to whom, the reason, and the message it
 was about), and a list of alert events (Twitch follows, subs, gifted subs, cheers, raids, channel
 points redemptions with the reward and what the viewer typed with it, hype trains with their level,
-points and top contributors, and bits spent on Power-ups; YouTube Super Chats, Super Stickers,
+points and top contributors, bits spent on Power-ups, and uses of your channel's custom Power-ups
+with the Power-up and what the viewer typed with it; YouTube Super Chats, Super Stickers,
 memberships, gifted memberships and Jewels gifts: who, what, how much, and the thank-you message
 sent for it, if any), which also keeps each one from being thanked twice. To group the chat by
 stream, it also keeps when each of your streams was live on each platform (its start and end).
@@ -208,8 +209,10 @@ You sign in with Twitch's device code login. For your streamer account Leafs Liv
   to list your channel's rewards, so you can pick which ones to thank or show on stream;
 - `channel:read:hype_train`, to hear when a hype train starts, reaches a new level and ends;
 - `bits:read`, to hear the bits spent in your channel (the app uses only the bits spent on
-  Power-ups: cheers already come through the chat) and, for credits that name everyone who
-  supports you, to read your channel's all-time bits leaderboard;
+  Power-ups: cheers already come through the chat), to hear when a viewer uses one of your
+  channel's custom Power-ups and what they typed with it, to list your channel's custom Power-ups
+  so you can pick which ones to thank or show on stream and see them beside your rewards, and, for
+  credits that name everyone who supports you, to read your channel's all-time bits leaderboard;
 - `channel:read:subscriptions`, to list who is subscribed to your channel now, and who gifted each
   gifted sub, for credits that name everyone who supports you;
 - `channel:manage:redemptions`, to make, change, pause, turn off and delete the channel points
@@ -229,9 +232,10 @@ A bot account gets only `user:write:chat`. Leafs Live reads your channel's chat 
 events, chat modes (slow mode, followers-only and the rest, and Shield mode), moderation actions,
 the messages AutoMod holds for review, unban requests (who sent them, when and what they wrote)
 and when one is answered or taken back, new follows, channel points redemptions, hype trains, bits
-spent on Power-ups, when an ad break begins, and whether your stream is live, since when, and when it goes online or offline. When you open a viewer's card it asks
+spent on Power-ups, uses of your custom Power-ups, when an ad break begins, and whether your stream is live, since when, and when it goes online or offline. When you open a viewer's card it asks
 Twitch when that account was made and since when it has followed your channel, to show them there,
-and when you set up channel points alerts it asks for your channel's list of rewards. When a
+and when you set up channel points alerts it asks for your channel's list of rewards; when you set
+up Power-ups alerts or open Channel points, for its list of custom Power-ups. When a
 viewer command's answer or a timed message needs them, it asks Twitch for your stream's title and category, or when
 the viewer who typed it (or the one they name) made their account and since when they've followed
 your channel. When a giveaway you run takes only followers or accounts of a certain age, it asks
