@@ -5,7 +5,7 @@ permalink: /leafs-live/privacy/
 
 # Leafs Live: privacy policy
 
-*Last updated: 10 December 2026*
+*Last updated: 27 December 2026*
 
 Leafs Live is a desktop app for Windows that reads a streamer's Twitch and YouTube chats, sends the
 streamer's replies, the thank-you messages the streamer turns on, the answers to the viewer
@@ -218,7 +218,8 @@ You sign in with Twitch's device code login. For your streamer account Leafs Liv
 - `channel:manage:redemptions`, to make, change, pause, turn off and delete the channel points
   rewards you set up in Leafs Live, to list what viewers redeemed on them and complete or refund
   those redemptions when you click Complete or Refund (Twitch lets an app change only the rewards
-  it created, and only their redemptions), and, when you turn on pausing rewards in alert control,
+  it created, and only their redemptions), to show, hide or delete a reward when the start, the end
+  or the total you set for it comes, and, when you turn on pausing rewards in alert control,
   to pause those rewards while alert control is paused or stopped and unpause them when you press
   Play;
 - `channel:read:ads`, to show when your next ad break comes, how long it is and how many snoozes
@@ -248,7 +249,11 @@ name up on Twitch (their user ID, name and picture link) and downloads their pro
 make a Twitch viewer the word brawl's boss and the app has no picture link for them yet, it asks Twitch for
 their user details (their name and picture link); your overlays load that picture from Twitch's image server. When you open Channel points, it asks Twitch for your channel's rewards with their
 settings, and for the redemptions waiting on the rewards Leafs Live created (who redeemed them,
-when and what they typed); it hears when one of those is completed or refunded on Twitch. When you
+when and what they typed); it hears when one of those is completed or refunded on Twitch. While a
+reward has a total of redemptions, it asks Twitch every few minutes, and after each redemption, for
+that reward and its redemptions since it was offered, to count them; the dates, the total and the
+IDs of the counted redemptions are kept in the profile's database until the reward is deleted or you
+take its total away. When you
 open Stream info, it asks Twitch for your channel's title, category, tags,
 language, content classification labels and branded content, and searches Twitch's categories by
 the name you type. When you open Moderation, it asks Twitch for your AutoMod levels, your
@@ -300,7 +305,7 @@ VIP Stamps makes Twitch VIPs of the viewers who reached your amount and takes VI
 viewers it made VIP who didn't, unless it's on vacation; it never takes VIP from someone you made
 VIP on twitch.tv or a permanent VIP, and never makes a moderator a VIP. It makes a permanent VIP
 you add a VIP right away, and takes that VIP away only when you remove them and choose so. It makes, changes, pauses, turns on or off or deletes a channel points reward
-only when you do it in Channel points, and completes or refunds a redemption only when you click
+only when you do it in Channel points, or when the start, the end or the total you set for that reward comes, and completes or refunds a redemption only when you click
 Complete or Refund, always as your streamer account, except the reward you pick for VIP Stamps,
 when it's one Leafs Live created: a redemption that gives a stamp is completed, and one that
 doesn't (a second one in the same stream, or one with no stream) is refunded. It changes your AutoMod levels, adds or

@@ -160,8 +160,11 @@ current app or only the apps you pick, so a video in the browser doesn't take ov
 turn it on.
 Channel points manages your Twitch
 rewards in the app and the dock: make one with its cost, prompt, color, limits per stream and per
-viewer, cooldown and whether it skips the queue, then pause it, turn it off, edit it or delete it;
-what viewers redeem waits in a queue to complete or refund, one at a time or all of a reward at
+viewer, cooldown and whether it skips the queue, then pause it, turn it off, edit it or delete it.
+A reward can start on a date and time, end on another or after the hours or days you set, and have
+a total of redemptions across streams; when it ends, Leafs Live hides it, ready to be offered
+again, or deletes it, while the app is open.
+What viewers redeem waits in a queue to complete or refund, one at a time or all of a reward at
 once. Rewards made on twitch.tv are listed too, and can be recreated in Leafs Live to manage them
 from there. Your custom Power-ups, which viewers buy with Bits, are listed with their price. Each
 reward and custom Power-up also says how its uses show in the chat: grouped in one row that
