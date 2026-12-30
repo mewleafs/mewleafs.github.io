@@ -11,14 +11,15 @@ One folder per app, with its pages under it:
 
 ```text
 _config.yml              site title, theme and the sitemap plugin
-index.md                 https://mewleafs.github.io/ (links to every app)
+index.md                 https://mewleafs.github.io/ (links to the public apps)
 robots.txt               lets crawlers in, points them to /sitemap.xml (built from every page)
-_includes/               snippets shared by pages, e.g. gw2-notice.html
+_includes/               snippets shared by pages, e.g. gw2-notice.html; head-custom.html keeps
+                         pages with `noindex: true` out of search engines
 leafs-content/           Leafs Content (desktop app)
   index.md               /leafs-content/          home page
   privacy.md             /leafs-content/privacy/
   terms.md               /leafs-content/terms/
-leafs-live/              Leafs Live (desktop app), same three pages
+leafs-live/              Leafs Live (personal app): short pages for Google, unlisted
 gw2-armoury/             GW2 Armoury (Twitch Extension), same three pages
 ```
 
