@@ -122,6 +122,7 @@ Scenes keep your own films and pictures for Starting soon, Be right back, an end
 and an overlay shows one behind its chat and alerts: a different one each time the scene comes on
 stream, or the one you pick. Sets, such as Winter, can shuffle only their films between two dates of
 every year. Each type can have words, such as "Be right back", that every film shows in its own free place.
+A film can also have a see-through part that goes in front of your model, such as a table, in a second overlay.
 The films play without sound, and you can change them from the app, the dock or a Stream Deck.
 Looks are other versions of what your stream shows, one on at a time: their own overlays, at the same
 address in OBS, alerts, scene films and the channel points rewards they offer or hide. A look comes when you
