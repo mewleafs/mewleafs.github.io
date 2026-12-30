@@ -122,6 +122,12 @@ Scenes keep your own films and pictures for Starting soon, Be right back, an end
 and an overlay shows one behind its chat and alerts: a different one each time the scene comes on
 stream, or the one you pick. Sets, such as Winter, can shuffle only their films between two dates of
 every year. The films play without sound, and you can change them from the app, the dock or a Stream Deck.
+Looks are other versions of what your stream shows, one on at a time: their own overlays, at the same
+address in OBS, alerts, scene films and the channel points rewards they offer or hide. A look comes when you
+press it (in the app, the dock or a Stream Deck), between two dates of every year, or when a viewer
+redeems the reward or custom Power-up you pick, and one button goes back. It can come behind a film of
+yours that covers the overlay with its own sound while everything changes, with the alerts waiting until
+it ends, and it can tell Warudo, on the same PC, to change your model.
 Credits roll at the end of a stream with everyone who supports you, or only who supported that
 stream: Twitch subscribers (everyone subscribed now, not gifted subs), gifters with their totals,
 the month's bits (with Twitch's leaderboard of the month), YouTube members of the last month, gifted memberships,
@@ -255,7 +261,7 @@ stream by calling a URL on your PC with a key only you have: play, pause, stop, 
 alerts; turn reader and important mode's pages and switch between the live chat, reader mode and
 important mode; take the featured message off; start and end the stream session and the chat race;
 start, end and show saved polls; open, close, draw and finish saved giveaways; start, pause,
-resume, skip, hint, shuffle and stop Word Sprout and turn its Endless on and off; start, pause, resume and stop a word brawl fight; roll and stop the credits; show another film of a scene, a certain one or go back to the shuffle; snooze or run Twitch ads; play, pause or skip what's playing; turn Twitch's slow, emote-only, followers-only, subscribers-only
+resume, skip, hint, shuffle and stop Word Sprout and turn its Endless on and off; start, pause, resume and stop a word brawl fight; roll and stop the credits; show another film of a scene, a certain one or go back to the shuffle; change to a look or back to the usual one; snooze or run Twitch ads; play, pause or skip what's playing; turn Twitch's slow, emote-only, followers-only, subscribers-only
 and Shield modes on and off and put a stream marker; apply saved stream info; send a line to chat;
 turn timed messages and viewer commands on and off; and play simulator presets. Connections lists
 every action with its URL ready to copy and a manual to save. The interface works in English and Spanish.

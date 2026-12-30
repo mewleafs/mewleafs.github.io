@@ -45,6 +45,8 @@ FrankerFaceZ for their emotes.
   stream marker, an ad, stream info) is sent by the app the same way as from its own buttons. It
   never gives out your sign-ins, and the list of the latest calls it shows in Connections is kept in
   memory only.
+- **Warudo**: when you give a look an action for it, the app sends that action's name to Warudo on your
+  own PC (`127.0.0.1`) each time the look comes or you press *Try*, and nothing else.
 - **Simulated events** (the app's simulator, to try alerts and overlays) are made on your PC, in
   simulated chats, and are never saved. Nothing about them reaches Twitch or YouTube, except that
   while you turn on *Really send to chat* the chat messages they lead to (such as thank-yous) go to
@@ -129,6 +131,8 @@ For viewers' characters, it keeps the look each viewer chose for theirs with a c
 their user ID and when).
 For scenes, it keeps copies of the films and pictures you add in your profile's library, with their
 names, types and sets, until you delete them.
+For looks, it keeps each one's name, dates, overlays, alerts, film and which rewards it offers, in the
+profile, until you delete it.
 For stream recaps, it keeps for each of your streams how many messages came each minute on each
 platform (counts, not the messages), the viewer counts it read while you were live, and the stream
 markers you made, the channels you raided and the ad breaks, with their times.
@@ -223,7 +227,7 @@ You sign in with Twitch's device code login. For your streamer account Leafs Liv
   rewards you set up in Leafs Live, to list what viewers redeemed on them and complete or refund
   those redemptions when you click Complete or Refund (Twitch lets an app change only the rewards
   it created, and only their redemptions), to show, hide or delete a reward when the start, the end
-  or the total you set for it comes, and, when you turn on pausing rewards in alert control,
+  or the total you set for it comes or when a look you set up offers or hides it, and, when you turn on pausing rewards in alert control,
   to pause those rewards while alert control is paused or stopped and unpause them when you press
   Play;
 - `channel:read:ads`, to show when your next ad break comes, how long it is and how many snoozes
