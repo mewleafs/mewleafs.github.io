@@ -38,7 +38,7 @@ turn them on, and only after enough viewers have written since the last one, so 
 spammed. The same alerts play on stream in an Alerts widget, one at a time, with your own
 picture, GIF or video and sound from your PC, set on each type's own page in the Alerts view once
 for every overlay: the type, each amount range, each channel points reward and each custom Power-up can show the alert,
-play only a sound or show nothing, each with its own picture, sound and volume or none, and a
+play only a sound or show nothing, each with its own picture, sound and volume or none, a picture can have its own place for the text, and a
 ruler shows which range an amount lands on; each overlay keeps its own text and look, and you can skip or replay them from the app or the dock.
 Alerts that come with a viewer's message (bits, subs, Super Chats, milestones, channel points with
 text, Power-ups) can also be read aloud on stream by one of Windows' own voices, right after the
@@ -121,7 +121,8 @@ write in a bubble, hug another viewer's or start a party with those who chatted 
 Scenes keep your own films and pictures for Starting soon, Be right back, an ending or any other type,
 and an overlay shows one behind its chat and alerts: a different one each time the scene comes on
 stream, or the one you pick. Sets, such as Winter, can shuffle only their films between two dates of
-every year. The films play without sound, and you can change them from the app, the dock or a Stream Deck.
+every year. Each type can have words, such as "Be right back", that every film shows in its own free place.
+The films play without sound, and you can change them from the app, the dock or a Stream Deck.
 Looks are other versions of what your stream shows, one on at a time: their own overlays, at the same
 address in OBS, alerts, scene films and the channel points rewards they offer or hide. A look comes when you
 press it (in the app, the dock or a Stream Deck), between two dates of every year, or when a viewer
@@ -130,7 +131,7 @@ yours that covers the overlay with its own sound while everything changes, with 
 it ends, and it can tell Warudo, on the same PC, to change your model.
 A PNGTuber made of your own pictures talks when you do, in an overlay: Leafs Live listens to your
 microphone on your PC, only while the avatar is on screen or its page is open, and records and sends
-nothing. It has outfits, each with its
+nothing. It has outfits, or two things you pick apart such as a season and an animal, each with its
 expressions (a quiet and a talking picture, and eyes shut to blink), which you change from the app, the dock or a Stream Deck, as you do between it and your model.
 Credits roll at the end of a stream with everyone who supports you, or only who supported that
 stream: Twitch subscribers (everyone subscribed now, not gifted subs), gifters with their totals,
