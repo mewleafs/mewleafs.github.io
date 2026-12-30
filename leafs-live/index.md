@@ -12,7 +12,7 @@ from the same feed, lets you allow or deny the messages Twitch's AutoMod holds, 
 every moderation action in your chats with an undo for timeouts and bans, runs chat commands typed in the message box (`/ban`, `/slow`, `/raid`…), shows
 each chat's modes (slow mode, followers-only, members-only…) with a switch for Twitch's and a raid
 shield button that turns on the protections you picked and back off, and drives customizable OBS
-overlays (chat, featured message, alerts, chat race, poll, giveaway, credits, now playing, Word Sprout, word brawl, viewers' characters, scenes) and an OBS dock
+overlays (chat, featured message, alerts, chat race, poll, giveaway, credits, now playing, Word Sprout, word brawl, viewers' characters, scenes, PNGTuber) and an OBS dock
 from a server that runs only on your PC. Simple rules can hide, dim, highlight or tag messages,
 and, once you turn them on, delete messages or time out or warn their authors (blocked words,
 links, shouting in capitals, too many emotes, the same text again), never touching you, your
@@ -128,6 +128,10 @@ press it (in the app, the dock or a Stream Deck), between two dates of every yea
 redeems the reward or custom Power-up you pick, and one button goes back. It can come behind a film of
 yours that covers the overlay with its own sound while everything changes, with the alerts waiting until
 it ends, and it can tell Warudo, on the same PC, to change your model.
+A PNGTuber made of your own pictures talks when you do, in an overlay: Leafs Live listens to your
+microphone on your PC, only while the avatar is on screen or its page is open, and records and sends
+nothing. It has outfits, each with its
+expressions (a quiet and a talking picture, and eyes shut to blink), which you change from the app, the dock or a Stream Deck, as you do between it and your model.
 Credits roll at the end of a stream with everyone who supports you, or only who supported that
 stream: Twitch subscribers (everyone subscribed now, not gifted subs), gifters with their totals,
 the month's bits (with Twitch's leaderboard of the month), YouTube members of the last month, gifted memberships,
@@ -261,7 +265,7 @@ stream by calling a URL on your PC with a key only you have: play, pause, stop, 
 alerts; turn reader and important mode's pages and switch between the live chat, reader mode and
 important mode; take the featured message off; start and end the stream session and the chat race;
 start, end and show saved polls; open, close, draw and finish saved giveaways; start, pause,
-resume, skip, hint, shuffle and stop Word Sprout and turn its Endless on and off; start, pause, resume and stop a word brawl fight; roll and stop the credits; show another film of a scene, a certain one or go back to the shuffle; change to a look or back to the usual one; snooze or run Twitch ads; play, pause or skip what's playing; turn Twitch's slow, emote-only, followers-only, subscribers-only
+resume, skip, hint, shuffle and stop Word Sprout and turn its Endless on and off; start, pause, resume and stop a word brawl fight; roll and stop the credits; show another film of a scene, a certain one or go back to the shuffle; put the PNGTuber on or off, change its expression or outfit, or keep its mouth closed; change to a look or back to the usual one; snooze or run Twitch ads; play, pause or skip what's playing; turn Twitch's slow, emote-only, followers-only, subscribers-only
 and Shield modes on and off and put a stream marker; apply saved stream info; send a line to chat;
 turn timed messages and viewer commands on and off; and play simulator presets. Connections lists
 every action with its URL ready to copy and a manual to save. The interface works in English and Spanish.

@@ -58,6 +58,11 @@ FrankerFaceZ for their emotes.
   The profile keeps which apps you picked and the names of the apps it has seen there. It reaches
   your chat only when you turn its chat line on or a viewer uses a command that says it (`!song`),
   sent like any other line. Its Play, Pause, Next and Previous buttons act on that app only.
+- **Your microphone** is listened to only for the PNGTuber: while it's on, its mouth isn't closed and
+  an overlay that has it is on screen, or while its page in the app is open. The app measures how loud
+  each moment is, to open and close the avatar's mouth, and drops the sound right away: it's never
+  recorded, saved or sent anywhere, and overlays only get whether you're talking. The profile keeps
+  which microphone you picked and how loud counts as talking.
 - **Logs and diagnostics** stay on your PC. *Save diagnostics…* writes a text file only when you ask
   for it, without sign-ins or chat history, and it's up to you whether to share it.
 
@@ -133,6 +138,8 @@ For scenes, it keeps copies of the films and pictures you add in your profile's 
 names, types and sets, until you delete them.
 For looks, it keeps each one's name, dates, overlays, alerts, film and which rewards it offers, in the
 profile, until you delete it.
+For the PNGTuber, it keeps copies of the pictures you add in your profile's library, with the names of
+its outfits and expressions, until you delete them (the files go the next time the profile opens).
 For stream recaps, it keeps for each of your streams how many messages came each minute on each
 platform (counts, not the messages), the viewer counts it read while you were live, and the stream
 markers you made, the channels you raided and the ad breaks, with their times.
