@@ -116,8 +116,8 @@ run, or stay out.
 Nothing about it is posted to chat.
 Viewers' characters, drawn from a character kit you add, come in on stream on each viewer's first
 message, wave and leave. You can also pick chat commands (Twitch and YouTube), channel points
-rewards and custom Power-ups (Twitch) that have a viewer's character come in, dance, jump, spin,
-hug another viewer's or start a party with those who chatted lately; none is picked until you do.
+rewards and custom Power-ups (Twitch) that have a viewer's character come in, dance, jump, spin, say what they
+write in a bubble, hug another viewer's or start a party with those who chatted lately; none is picked until you do.
 Scenes keep your own films and pictures for Starting soon, Be right back, an ending or any other type,
 and an overlay shows one behind its chat and alerts: a different one each time the scene comes on
 stream, or the one you pick. Sets, such as Winter, can shuffle only their films between two dates of
