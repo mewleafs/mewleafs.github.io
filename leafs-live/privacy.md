@@ -5,7 +5,7 @@ permalink: /leafs-live/privacy/
 
 # Leafs Live: privacy policy
 
-*Last updated: 27 December 2026*
+*Last updated: 30 December 2026*
 
 Leafs Live is a desktop app for Windows that reads a streamer's Twitch and YouTube chats, sends the
 streamer's replies, the thank-you messages the streamer turns on, the answers to the viewer
@@ -125,6 +125,8 @@ and when (levels never go down), the number of chat races, podiums, polls, givea
 wins of each Twitch viewer whose records the chat history's retention deleted (so those counts
 don't drop), and, for up to six hours, a level a viewer just reached, until their next message
 shows it to you.
+For viewers' characters, it keeps the look each viewer chose for theirs with a code in chat (the code,
+their user ID and when).
 For stream recaps, it keeps for each of your streams how many messages came each minute on each
 platform (counts, not the messages), the viewer counts it read while you were live, and the stream
 markers you made, the channels you raided and the ad breaks, with their times.
@@ -148,12 +150,12 @@ them as the same person).
 
 - **Twitch:** messages, moderation log entries, alert events, chat race places, polls with their votes, giveaways with their entries and stream times are deleted after 90 days by
   default; you can change that in Settings, or keep them forever. Viewer records, viewer stats,
-  achievements, stream recaps, hype moments, word game rounds and points and word brawl fights and hits stay until you delete the profile,
+  achievements, viewers' characters, stream recaps, hype moments, word game rounds and points and word brawl fights and hits stay until you delete the profile,
   and stream pack files until you delete them.
 - **Discord:** finished Discord giveaways, with the names they drew from, are deleted after the same
   90 days by default, or as your Settings say; one still running stays until you finish or cancel it.
 - **YouTube:** messages, moderation log entries, alert events, chat race places, poll votes (and the polls YouTube viewers voted in), giveaway entries (and the giveaways YouTube viewers entered) and stream times are deleted after 30 days, viewer stats and YouTube's part of stream recaps, hype moments and stream pack files 30 days after the stream they're about (a stream pack with nothing else left is deleted), word game points 30 days after they were scored, word brawl hits 30 days after their fight, the broadcast Stream info last read or set 30 days after it was, and viewer records
-  30 days after they were last seen, or sooner if your Settings say so. A viewer who chats again is
+  and viewers' characters 30 days after they were last seen, or sooner if your Settings say so. A viewer who chats again is
   seen again.
 
 **If you chat on a channel that uses Leafs Live:** your public chat messages are read through
