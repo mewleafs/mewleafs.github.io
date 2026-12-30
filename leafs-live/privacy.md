@@ -127,6 +127,8 @@ don't drop), and, for up to six hours, a level a viewer just reached, until thei
 shows it to you.
 For viewers' characters, it keeps the look each viewer chose for theirs with a code in chat (the code,
 their user ID and when).
+For scenes, it keeps copies of the films and pictures you add in your profile's library, with their
+names, types and sets, until you delete them.
 For stream recaps, it keeps for each of your streams how many messages came each minute on each
 platform (counts, not the messages), the viewer counts it read while you were live, and the stream
 markers you made, the channels you raided and the ad breaks, with their times.
