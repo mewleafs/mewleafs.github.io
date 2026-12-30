@@ -114,6 +114,10 @@ Either game can take only messages starting with ! as plays (viewer commands sta
 says so on stream, and the plays in the dock's and the app's chat can show, fold into one line per
 run, or stay out.
 Nothing about it is posted to chat.
+Viewers' characters, drawn from a character kit you add, come in on stream on each viewer's first
+message, wave and leave. You can also pick chat commands (Twitch and YouTube), channel points
+rewards and custom Power-ups (Twitch) that have a viewer's character come in, dance, jump, spin,
+hug another viewer's or start a party with those who chatted lately; none is picked until you do.
 Credits roll at the end of a stream with everyone who supports you, or only who supported that
 stream: Twitch subscribers (everyone subscribed now, not gifted subs), gifters with their totals,
 the month's bits (with Twitch's leaderboard of the month), YouTube members of the last month, gifted memberships,

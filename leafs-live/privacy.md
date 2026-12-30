@@ -237,8 +237,8 @@ the messages AutoMod holds for review, unban requests (who sent them, when and w
 and when one is answered or taken back, new follows, channel points redemptions, hype trains, bits
 spent on Power-ups, uses of your custom Power-ups, when an ad break begins, and whether your stream is live, since when, and when it goes online or offline. When you open a viewer's card it asks
 Twitch when that account was made and since when it has followed your channel, to show them there,
-and when you set up channel points alerts it asks for your channel's list of rewards; when you set
-up Power-ups alerts or open Channel points, for its list of custom Power-ups. When a
+and when you set up channel points alerts, or pick a reward for something viewers' characters do, it asks for your channel's list of rewards; when you set
+up Power-ups alerts, pick a Power-up for viewers' characters or open Channel points, for its list of custom Power-ups. When a
 viewer command's answer or a timed message needs them, it asks Twitch for your stream's title and category, or when
 the viewer who typed it (or the one they name) made their account and since when they've followed
 your channel. When a giveaway you run takes only followers or accounts of a certain age, it asks
